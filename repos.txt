@@ -1,0 +1,16 @@
+deb https://archive.ubuntu.com/ubuntu noble main universe multiverse
+deb https://archive.ubuntu.com/ubuntu noble-updates main universe multiverse
+deb https://archive.ubuntu.com/ubuntu noble-backports main universe multiverse
+deb https://archive.ubuntu.com/ubuntu noble-security main universe multiverse
+deb [arch=i386] https://archive.ubuntu.com/ubuntu noble main universe multiverse
+deb [arch=i386] https://archive.ubuntu.com/ubuntu noble-updates main universe multiverse
+deb [arch=i386] https://archive.ubuntu.com/ubuntu noble-backports main universe multiverse
+deb [arch=i386] https://archive.ubuntu.com/ubuntu noble-security main universe multiverse
+
+deb https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64 /
+deb https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64 /
+
+deb https://nginx.org/packages/mainline/ubuntu noble nginx
+
+deb https://download.docker.com/linux/ubuntu jammy stable
+deb https://download.docker.com/linux/ubuntu noble stable
