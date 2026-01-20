@@ -2,12 +2,7 @@
 
 This tool validates the integrity of Debian package repositories by verifying that all referenced `.deb` files exist and match their expected hashes (SHA256/MD5).
 
-## Features
-
-- **High Performance**: Uses `asyncio` and `multiprocessing` to saturate network links (up to 10Gbps).
-- **Comprehensive Validation**: Checks both existence and cryptographic hashes of packages.
-- **Reporting**: Generates a fast failure log (`failures.log`) and a clean deletion list (`deletion_list.txt`) for cleanup scripts.
-- **Robust**: Handles HTTP errors, timeouts, and malformed metadata gracefully.
+Vibe coded by Gemini.
 
 ## Setup
 
@@ -50,4 +45,4 @@ You can adjust concurrency settings in `deb_verify.py` if needed:
 
 ## License
 
-MIT
+WTFPL
