@@ -1,0 +1,16 @@
+deb https://mirrors.syd.wacky.one/ubuntu noble main universe multiverse
+deb https://mirrors.syd.wacky.one/ubuntu noble-updates main universe multiverse
+deb https://mirrors.syd.wacky.one/ubuntu noble-backports main universe multiverse
+deb https://mirrors.syd.wacky.one/ubuntu noble-security main universe multiverse
+deb [arch=i386] https://mirrors.syd.wacky.one/ubuntu noble main universe multiverse
+deb [arch=i386] https://mirrors.syd.wacky.one/ubuntu noble-updates main universe multiverse
+deb [arch=i386] https://mirrors.syd.wacky.one/ubuntu noble-backports main universe multiverse
+deb [arch=i386] https://mirrors.syd.wacky.one/ubuntu noble-security main universe multiverse
+
+deb https://mirrors.syd.wacky.one/cuda/ubuntu2204/ /
+deb https://mirrors.syd.wacky.one/cuda/ubuntu2404/ /
+
+deb https://mirrors.syd.wacky.one/nginx noble nginx
+
+deb https://mirrors.syd.wacky.one/docker jammy stable
+deb https://mirrors.syd.wacky.one/docker noble stable
